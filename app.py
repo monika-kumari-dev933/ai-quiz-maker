@@ -10,10 +10,14 @@ api_key = os.environ.get("UNOROUTER_API_KEY") or st.secrets["UNOROUTER_API_KEY"]
 client = OpenAI(base_url="https://api.unorouter.com/v1", api_key=api_key)
 
 models = [
+    "gpt-5-mini:free"
+    "llama-3.3-70b:free"
+    "mistral-small-3.2:free"
+    "gpt-oss-120b:free"
+    "glm-4.7-flash:free"
     "deepseek-v4-flash:free",
     "glm-5.2:free",
 ]
-
 
 def ask_ai(prompt):
     for attempt in range(2):
